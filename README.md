@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived.** It has been merged into [krizad/thai-financial-holiday-helper-package](https://github.com/krizad/thai-financial-holiday-helper-package). Please use the new repository for updates and issues.
+
 # Thai Financial Holiday - Demo & Docs
 
 เว็บไซต์ Demo & Documentation สำหรับแพ็กเกจ [@krizad/thai-financial-holiday-helper](https://www.npmjs.com/package/@krizad/thai-financial-holiday-helper)
